@@ -1,0 +1,1 @@
+exports.mostrarMensaje=(req,res)=>res.send("Controlador funcionando");

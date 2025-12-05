@@ -1,0 +1,6 @@
+Ejercicios resueltos de la guía:
+1. Crear servidor
+2. CRUD completo
+3. Middlewares
+4. Rutas
+5. Controladores
